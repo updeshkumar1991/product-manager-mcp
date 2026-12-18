@@ -1,0 +1,6 @@
+{
+  "terminal.integrated.env.linux": {
+    "PATH": "${env:HOME}/node/bin:${env:PATH}"
+  },
+  "node.defaultInterpreter": "/home/student/node/bin/node"
+}
